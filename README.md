@@ -25,4 +25,3 @@
 
 <h2>Growing a little intelligence 🌱</h2>
 <img width="100%" src="https://raw.githubusercontent.com/jity16/jity16/scenery/garden.gif" alt="Pixel farm showing my last 28 days of GitHub contributions">
-<p>One plot per day, oldest to newest across each row. The more I contribute, the more the garden grows.</p>

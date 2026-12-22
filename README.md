@@ -9,8 +9,9 @@
 </table>
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/jity16/Loomcraft"><img width="50%" src="workflow.svg" alt="LoomCraft"></a><br><b><a href="https://github.com/jity16/Loomcraft">LoomCraft</a></b><br>Run and revise agent workflows visually.</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/jity16/tmux-project-colors"><img width="50%" src="tabs.svg" alt="tmux-project-colors"></a><br><b><a href="https://github.com/jity16/tmux-project-colors">tmux-project-colors</a></b><br>Color tmux sessions by project.</td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/jity16/Loomcraft"><img width="60%" src="workflow.svg" alt="LoomCraft"></a><br><b><a href="https://github.com/jity16/Loomcraft">LoomCraft</a></b><br>Run and revise agent workflows visually.</td>
+<td width="34%" valign="top" align="center"><a href="https://github.com/jity16/GitValley"><img width="84%" src="https://raw.githubusercontent.com/jity16/GitValley/main/examples/desktop.gif" alt="GitValley pixel farm on macOS"></a><br><b><a href="https://github.com/jity16/GitValley">GitValley</a></b><br>Grow a pixel farm from your GitHub commits.</td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/jity16/tmux-project-colors"><img width="60%" src="tabs.svg" alt="tmux-project-colors"></a><br><b><a href="https://github.com/jity16/tmux-project-colors">tmux-project-colors</a></b><br>Color tmux sessions by project.</td>
 </tr>
 </table>
 <h2>Selected publications</h2>

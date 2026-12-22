@@ -1,4 +1,4 @@
-<img width="100%" src="valley.gif" alt="PersianCat Valley · A little cat by the lake at sunset">
+<img width="100%" src="https://raw.githubusercontent.com/jity16/jity16/scenery/valley.gif" alt="PersianCat Valley · A little cat by the lake">
 <h2>Hi, I’m Tianying Ji 👋</h2>
 <p>I study reinforcement learning and robotics, and build AI agents for scientific discovery.</p>
 
@@ -22,3 +22,7 @@
 <tr><td width="28%"><a href="https://sites.google.com/view/h2oplusauthors/"><img width="100%" src="h2oplus.gif" alt="h2oplus experiment"></a></td><td><b><a href="https://arxiv.org/abs/2309.12716">H2O+: An Improved Framework for Hybrid Offline-and-Online RL with Dynamics Gaps</a></b><br>ICRA 2025<br><a href="https://arxiv.org/abs/2309.12716">Paper</a> · <a href="https://sites.google.com/view/h2oplusauthors/">Project</a></td></tr>
 </table>
 <p><a href="https://jity16.github.io/">More publications</a>　·　<a href="https://scholar.google.com/citations?user=S_Jq-EwAAAAJ">Google Scholar</a></p>
+
+<h2>Growing a little intelligence 🌱</h2>
+<img width="100%" src="https://raw.githubusercontent.com/jity16/jity16/scenery/garden.gif" alt="Pixel farm showing my last 28 days of GitHub contributions">
+<p>One plot per day, oldest to newest across each row. The more I contribute, the more the garden grows.</p>

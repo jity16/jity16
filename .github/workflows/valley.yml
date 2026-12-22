@@ -1,0 +1,31 @@
+name: PersianCat Valley
+on:
+  workflow_dispatch:
+  schedule:
+    # 06:07, 09:07, 17:07 and 20:07 Singapore time
+    - cron: '7 1,9,12,22 * * *'
+permissions:
+  contents: write
+concurrency: valley-art
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: scenery
+          path: art
+      - run: python -m pip install Pillow==11.3.0
+      - name: Render the valley and farm
+        id: draw
+        run: python scenes/update.py art
+      - name: Publish changed images
+        if: success() || (failure() && steps.draw.outcome == 'failure')
+        working-directory: art
+        run: |
+          git add -- valley.gif garden.gif
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh valley scenery'
+          git push origin HEAD:scenery

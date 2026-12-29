@@ -29,4 +29,4 @@
 <p><a href="https://jity16.github.io/">More publications</a>　·　<a href="https://scholar.google.com/citations?user=S_Jq-EwAAAAJ">Google Scholar</a></p>
 
 <h2>Growing a little intelligence 🌱</h2>
-<img width="100%" src="https://raw.githubusercontent.com/jity16/jity16/scenery/garden.gif" alt="Pixel farm showing my last 28 days of GitHub contributions">
+<a href="https://github.com/jity16/GitValley"><img width="100%" src="https://raw.githubusercontent.com/jity16/jity16/scenery/garden.svg" alt="GitValley · My last 28 days of GitHub contributions, oldest at top left and today at bottom right"></a>
